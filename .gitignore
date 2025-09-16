@@ -1,0 +1,5 @@
+
+# Jest API
+node_modules/
+/test-results/
+.vscode
